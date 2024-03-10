@@ -13,6 +13,7 @@ Welcome to the shangrila-vhp wiki!
 * 03-09-2024: 
   01. CoPilot renders. Wow! [https://github.com/Shangrila-VHP/shangrila-vhp/commit/c9e371ea81127ce9481c9714a534adc049e7f865](https://github.com/Shangrila-VHP/shangrila-vhp/commit/c9e371ea81127ce9481c9714a534adc049e7f865)
   02. Pulling these renders into the Readme in the following sequence:
+
    img/03-10-2024-Render-CoPilot-Hooyah-Main-01.jpg
 
    img/03-10-2024-Render-CoPilot-Hooyah-Main-05.jpg
