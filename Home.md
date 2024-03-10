@@ -24,8 +24,6 @@ Welcome to the shangrila-vhp wiki!
 
    img/03-10-2024-Render-CoPilot-Hooyah-Main-04.jpg
 
-   img/03-10-2024-Render-CoPilot-Hooyah-Main-05.jpg
-
    img/03-10-2024-Render-CoPilot-Hooyah-Main-06.jpg
 
    img/03-10-2024-Render-CoPilot-Hooyah-Main-07.jpg
