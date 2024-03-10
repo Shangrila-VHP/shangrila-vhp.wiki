@@ -14,12 +14,21 @@ Welcome to the shangrila-vhp wiki!
   01. CoPilot renders. Wow! [https://github.com/Shangrila-VHP/shangrila-vhp/commit/c9e371ea81127ce9481c9714a534adc049e7f865](https://github.com/Shangrila-VHP/shangrila-vhp/commit/c9e371ea81127ce9481c9714a534adc049e7f865)
   02. Pulling these renders into the Readme in the following sequence:
    img/03-10-2024-Render-CoPilot-Hooyah-Main-01.jpg
+
    img/03-10-2024-Render-CoPilot-Hooyah-Main-05.jpg
+
    img/03-10-2024-Render-CoPilot-Hooyah-Main-02.jpg
+
    img/03-10-2024-Render-CoPilot-Hooyah-Main-03.jpg
+
    img/03-10-2024-Render-CoPilot-Hooyah-Main-04.jpg
+
    img/03-10-2024-Render-CoPilot-Hooyah-Main-05.jpg
+
    img/03-10-2024-Render-CoPilot-Hooyah-Main-06.jpg
+
    img/03-10-2024-Render-CoPilot-Hooyah-Main-07.jpg
+
    img/03-10-2024-Render-CoPilot-Hooyah-Main-08.jpg
+
 * 03-09-2024: Note: Updates do not go all the way back to 2023. Previous updates remain in Clickup and I am just testing this feature.
