@@ -1,6 +1,6 @@
 Welcome to the shangrila-vhp wiki!
 
-# Updates (Latest to earliest. 
+# Updates (Latest to earliest). 
 
 * 03-28-2024: Today, I spent a little bit of time updating the simple budget that I had created last year (February, 2023). Here is the link: 
  https://docs.google.com/spreadsheets/d/1UCKKH7VVqoafzyE_3Dc9-L4a1Vtmi-4Hmhda887AsPc/edit?usp=sharing
