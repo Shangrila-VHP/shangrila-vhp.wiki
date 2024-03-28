@@ -2,7 +2,8 @@ Welcome to the shangrila-vhp wiki!
 
 # Updates (Latest to earliest. 
 
-
+* 03-28-2024: Today, I spent a little bit of time updating the simple budget that I had created last year (February, 2023). Here is the link: 
+ https://docs.google.com/spreadsheets/d/1UCKKH7VVqoafzyE_3Dc9-L4a1Vtmi-4Hmhda887AsPc/edit?usp=sharing
 * 03-20-2024: I pitched to an incubator. This was my first attempt to try and synthesize the different ideas together (Most, but not all ideas). If anyone is reading this and you have feedback for me, then please do let me know! Here is the link to the demo via: [loom demo](https://www.loom.com/share/91d2873c35a9487babf00eb888cf8b40?sid=5594f83f-198c-4030-a581-db7e3e02c6c8)
 * 03-10-2024: Earlier, Uploaded two videos to Youtube. Reference: Back in January, I started making the models out of cardboard, glue and some elastic
 
