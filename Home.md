@@ -1,6 +1,9 @@
 Welcome to the shangrila-vhp wiki!
 
 # Updates (Latest to earliest). 
+> 05-26-2024: Tinkering with Blender and Copilot together. Thanks to this video. [Blender Tutorial – How to Use AI to Create 3D Models (ChatGPT and Blender) (youtube.com)](https://www.youtube.com/watch?v=x60zHw_z4NM)
+> >
+
 
 * 05-25-2024: Got access to CoPilot free trial. Tinkering with it today in a private repository. [link](https://github.com/Shangrila-VHP/tinkering-copilot). Then shifted to Blender and tinkering with it for about 45 minutes. Total time, over 3 hours. But need to take breaks. 
 * 04-17-2024: When I was working on the sister initiative, Bing Image Search actually surprised me, when I clicked on the 'Surprise me' feature. It generated the entire prompt and then the accompanying images. Very interesting! Here are the images that it generated. [link here](https://github.com/Shangrila-VHP/shangrila-vhp/commit/ebe466127cead12e528ef9fdac037a54946a94c3)
