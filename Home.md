@@ -2,6 +2,7 @@ Welcome to the shangrila-vhp wiki!
 
 # Updates (Latest to earliest). 
 
+* 05-25-2024: Got access to CoPilot free trial. Tinkering with it today in a private repository. [link](https://github.com/Shangrila-VHP/tinkering-copilot). Then shifted to Blender and tinkering with it for about 45 minutes. Total time, over 3 hours. But need to take breaks. 
 * 04-17-2024: When I was working on the sister initiative, Bing Image Search actually surprised me, when I clicked on the 'Surprise me' feature. It generated the entire prompt and then the accompanying images. Very interesting! Here are the images that it generated. [link here](https://github.com/Shangrila-VHP/shangrila-vhp/commit/ebe466127cead12e528ef9fdac037a54946a94c3)
 * 04-17-2024: Right now, I am working on a sister initiative (which is not on Github). Basically, I had an idea for enabling an OKR (Objectives and Key Results) for moral/ever-lasting/perpetual peace across all realms. This was a series of thoughts that I had a couple of years ago and it was a part/portion of an exercise that I was invited to and my contribution to that exercise. I sought permission to then transfer this bit and this is what I am working on at the moment. If you'd like to collaborate, then find me on the web! Cheers! 
 ![](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/img/04-17-2024%20-%20Eudaimonia%20-%20Ever%20lasting%20peace.PNG?raw=true)
