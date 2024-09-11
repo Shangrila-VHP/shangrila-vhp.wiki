@@ -4,6 +4,13 @@ Welcome to the shangrila-vhp wiki!
 
 * 09-11-2024: I wrote to 'Veterans Canteen Service (VCS) - United States - Veterans Affairs (VA)' [link](https://www.vacanteen.va.gov/VACANTEEN/Contact_Us.asp) By now, I must have watched at least 20 to 25 hours of content via Youtube (which I have not logged officially), focusing on how troops are fed. During training, during missions (other details not shared for security related reason. Even though I am a civilian). I did not map this officially, but it's important to consider supply-chain, training, standards for maintaining hygiene, source for nutritional intake and other issues. But there are other issues also and depending on a situation by situation basis. So continuity plans are key. But this isn't what I was thinking here. I was just thinking quality and nutritious foods. Now the entry for VCS has been initiated in my CRM, I will wait for their response.  
 
+* 09-07-2024: While not directly part of the Shangrila-VHP initiative, so far I have dedicated 16 hours looking into what the team at 'ABTC - A Better Tent City' is doing. An year ago, I also had the privilege of meeting Laura and Nadine in person. When I volunteered on site. I also spoke to Jeff from their team, who works for the City. In the following weeks, I then met with Tony Stortz and I was not very well prepared for this meeting. But Tony is a young individual doing incredible work across Canada and I hear United States. How this came back in my awareness is that I didn't convert my paper based notes to an electronic format (I did that for my meeting with Jeff on the phone. But forgot to do it for the meeting with Laura). But I finally got a chance to do that one year later and I shared my notes with both.  Which they appreciated. Here are the links to the notes and also links to other resources (below). I have a sense that ABTC could be the molecule which could help form constructs through which homelessness can be tackled around the world. So it's the right molecules coming together.
+* * ABTC website: [https://www.abettertentcity.org/](https://www.abettertentcity.org/)
+* * ABTC Support Page: [https://www.abettertentcity.org/support](https://www.abettertentcity.org/support)
+* * ABTC Documentary via Alair Homes (Alair Homes has been involved with the project, from what I recall): [Link](https://www.youtube.com/watch?v=1hhRe1HHkfU)
+** If I get approval from Laura and Jeff, then I will share the notes from my meetings with them here. 
+
+
 * 06-02-2024: While not directly related to Shangrila-VHP. Getting back into the habit of planning. 
 * * Day, W, M, Quarter, Y
 * * I also wish to integrate teachings via (including but not limited to):
