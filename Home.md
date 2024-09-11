@@ -8,7 +8,7 @@ Welcome to the shangrila-vhp wiki!
 * * ABTC website: [https://www.abettertentcity.org/](https://www.abettertentcity.org/)
 * * ABTC Support Page: [https://www.abettertentcity.org/support](https://www.abettertentcity.org/support)
 * * ABTC Documentary via Alair Homes (Alair Homes has been involved with the project, from what I recall): [Link](https://www.youtube.com/watch?v=1hhRe1HHkfU)
-** If I get approval from Laura and Jeff, then I will share the notes from my meetings with them here. 
+* * If I get approval from Laura and Jeff, then I will share the notes from my meetings with them here. 
 
 
 * 06-02-2024: While not directly related to Shangrila-VHP. Getting back into the habit of planning. 
