@@ -2,6 +2,8 @@ Welcome to the shangrila-vhp wiki!
 
 # Updates (Latest to earliest). 
 
+* 09-11-2024: I wrote to 'Veterans Canteen Service (VCS) - United States - Veterans Affairs (VA)' [link](https://www.vacanteen.va.gov/VACANTEEN/Contact_Us.asp) By now, I must have watched at least 20 to 25 hours of content via Youtube (which I have not logged officially), focusing on how troops are fed. During training, during missions (other details not shared for security related reason. Even though I am a civilian). I did not map this officially, but it's important to consider supply-chain, training, standards for maintaining hygiene, source for nutritional intake and other issues. But there are other issues also and depending on a situation by situation basis. So continuity plans are key. But this isn't what I was thinking here. I was just thinking quality and nutritious foods. Now the entry for VCS has been initiated in my CRM, I will wait for their response.  
+
 * 06-02-2024: While not directly related to Shangrila-VHP. Getting back into the habit of planning. 
 * * Day, W, M, Quarter, Y
 * * I also wish to integrate teachings via (including but not limited to):
