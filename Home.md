@@ -2,6 +2,20 @@ Welcome to the shangrila-vhp wiki!
 
 # Updates (Latest to earliest). 
 
+* 09-1x-2024:
+* * While not directly related to this project. I had good success with a new format that I am trying. Basically I've tried a lot of different approached over the years/decades. I guess up and until a decade ago, I didn't exactly plan each and every single area of my life. I mean I would take care of myself, I would manage my finances (minus the negative habits like gambling that I had started developing a while ago.). I would contribute towards my child's education funds (the funds were depleted because of my gambling addiction). And I would plan each hour of the vacation time in the past (Not so much in my 30's) as I wanted to get maximum value out of my travels. I think I started planning because I started looking up to folks in the Defense sector. I also built an appreciation for planning, learning what I have, about individuals in the past. Planning itself is an activity, what is in your heart, is what planning can help you amplify. For me, I feel that consciousness exists and karma is real. Anyhow to come back to the topic and as shared, I have tried different approaches over the years. My recent approach towards staying organized and beginning to employ this next phase of planning in my life involves: 
+* * * Deploying a Kanban Board (As of September, 2024)
+* * * Keeping 4 calendars: Offline, Online Calendar, a Calendar that I populate manually by pulling in the '1 to 3' major items that I work on each day and a cal.com account if someone wishes to book time with me.
+* * * * This is a bit of a work, but it works for me. Each option serves a utility. 
+* * Sometime during the past couple of days (without giving all the details) I gave myself a 'window' of time and 'created a list' of items I need to tackle during this time. This list was heavy on chores and this is why I said that this update is not directly related to this project. 
+* * * Taking this 'daily checklist' approach turned out to be hyper-efficient! I managed to tackle almost every single task on the list. Provided that the duration extended by a couple of hours. By the end of the day, I felt really good for staying on track and achieving everything I had sought to achieve that day. 
+* * At the back of my mind there is a thought about the nature of work. As well, taking a more targeted/tighter approach towards getting stuff done (Cal Newport/David Allen) is not to downplay the other approaches that I have undertaken or that others undertake. The answers/thoughts I had sought to share via Quora and elsewhere, basically thinking about what the pioneers were saying. These all appear to be coming true. The nature of work is going to fundamentally change drastically and irreversibly.
+* * I guess for me, my efforts over the years/decades are beginning to converge in a healthy set of ways.
+* * * I am quantitatively decluttering my environments and keeping them decluttered. 
+* * * I am keen on creating newer systems to help me get more organized. 
+* * * Doing all of the above mentioned and more is helping contribute towards my self-confidence & self-esteem. It is also helping me become more calm. Focusing on the intention behind each and every endeavor. Thinking and pausing and focusing on the why. (Simon Sinek). Even simple things like eating or sipping coffee. I now find myself thinking consciously about what I am doing in that moment and focusing on the how, and I guess the why. Awareness is developing
+* * If you are reading this, I am curious what systems/models/mode and methods + do you employ in order to become increasingly organized and disciplined. Would love to know your thoughts! Cheers!
+
 * 09-11-2024:
 * * If you are visiting this wiki for the very first time, there are updates here in the Wiki and also from the main page of this project. 
 * * Shangrila-VHP (Veterans Healing Places) is supported by at-least two other concepts. 
