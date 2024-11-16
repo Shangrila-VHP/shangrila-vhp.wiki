@@ -2,6 +2,9 @@ Welcome to the shangrila-vhp wiki!
 
 # Updates (Latest to earliest). 
 
+* 11-16-2024
+Many hours later. I got number of things to work. But had some troubles with getting ssh keys to work. I think I should spend a bit more time here. As I also do not wish for the keys to get compromised. Besides, there is no intellectual property that I need to secure right now. It's close to 0300 and I am tinkering with some basic code on Freecad. Which is what I should have been doing. 
+
 * 11-15-2024
 I am going to spend at-least 1 hour today learning about how Freecad actually works. Seeing that the *nix box is operational. I will start with simpler designs leveraging information/tutorials from Freecad's wiki directly. [Tutorial 01 for me](https://wiki.freecad.org/Basic_Part_Design_Tutorial). Internal documentation only: Ledger 860pdm29n has been moved as a sub-task under the parent task. Both of which are not private.
 
