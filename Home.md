@@ -4,7 +4,7 @@ Welcome to the shangrila-vhp wiki!
 
 * 11-19-2024 (Second update)
 * * I took these pictures during my first walk yesterday. (Walk 01 of 02). [link](https://github.com/Shangrila-VHP/shangrila-vhp/commit/214f1e506dffda1111f8f83a8ae57e8c1835c736)
-* * * I am fortunate to already connect with a representative at both Cat and Bobcat. It's incredible what machines can do with electricity, code, pneumatic +
+* * * I am fortunate to already connect with a representative at both Cat and Bobcat. It's incredible what machines can do with electricity, code, pneumatics +
 * * * * I am confident that we can house every veteran across OTAN in < 6 months. 
 * * * * * Housing for everyone on Earth in a sustainable and ethically sourced manner is also possible in 6 months. But that's a decision humans need to make. It's like pieces of the tetris puzzle have to re-align for the base to make contact with the bricks. So that some energy can flow. 
 * * I am also really grateful for 'Team Fearless'. I love listening to the motivational speeches during my walks and workouts. Added bonus when remixes of Jim Rohn and Les Brown come up. 
