@@ -2,6 +2,11 @@ Welcome to the shangrila-vhp wiki!
 
 # Updates (Latest to earliest). 
 
+* 12-01-2024
+* * Smartdraw's pricing model does not allow free use of the product/offering beyond the trial version. For now, I decided to install [Libre Draw](https://www.libreoffice.org/discover/draw/). Then leverage an online tutorial and get going. 
+* * The source file for Libre-Office Draw (not Libre Draw) can be located under the following location. Suffice to say, you will need Libre-Office Draw in order to open the source file. [link](https://github.com/Shangrila-VHP/shangrila-vhp/tree/main/design-and-scripting-public/libreoffice-draw)
+* * The exported image can also be located via the same link. Rendered here also. ![Libre-Office Draw Test on 12-01-2024](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/libreoffice-draw/12-01-2024%20-%20LibreDraw%20-%20Conference%20Room%20-%20Practice%20session%2001.jpg)
+
 * 11-30-2024
 * * Second update for the evening. Shangrila-VHP is designed to work in harmony/conjunction with the states sister initiatives. I have added the links to the sister initiatives on the side panel of this wiki (Also accessible below). I've also made posts about this in the past. 
 * * * The vision is to enable infrastructure between Mars and Jupiter. [https://asi.surge.sh/](https://asi.surge.sh/) and then leverage the proceeds in order to launch/sustain a global/quality infrastructure for healthcare [https://auh.surge.sh/](https://auh.surge.sh/)
