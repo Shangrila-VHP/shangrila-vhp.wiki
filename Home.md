@@ -3,9 +3,10 @@ Welcome to the shangrila-vhp wiki!
 # Updates (Latest to earliest). 
 
 * 12-02-2024
-* * [Leveraging the basic modeling tutorial off of freecad's wiki](https://wiki.freecad.org/Basic_modeling_tutorial). 50% success rate. Method 02 didn't work for me upon first attempt. Also, it looks like if you have the entire object selected and generate a picture, then that is how the object is exported. In the greenish hue of the entire object being selected. 1 hour of effort tonight. 
+* * [Leveraging the basic modeling tutorial off of freecad's wiki](https://wiki.freecad.org/Basic_modeling_tutorial). 50% success rate. Method 02 didn't work for me upon first attempt. Also, it looks like if you have the entire object selected and generate a picture, then that is how the object is exported. In the greenish hue of the entire object being selected. 1.5 hour of effort tonight. 
 * * * Export of the renders. Rather simple exercise. But [here are the renders](https://github.com/Shangrila-VHP/shangrila-vhp/commit/0db94b4723a6c9345542733aa7e8dd3d28fc51a6).
-* * * So far, I have invested about 15.5 hours (15 and a half) towards beginning to learn Freecad, since the mid of last month (November). I am just starting to get comfortable with the UI. The learning curve is steep for me. 
+* * * So far, I have invested about 15.5 hours (15 and a half) towards beginning to learn Freecad, since the mid of last month (November). I am just starting to get comfortable with the UI. The learning curve is steep for me.
+* * * I am also working on importing CAD assets into FreeCAD. It relies on a third party utility, which I have to compile manually. It's taking it's merry time. 
 * * * Ledger for internal id: 860pdm29n Under Shangrila-VHP main container/bucket. (For internal purposes only)
 
 * 12-01-2024
