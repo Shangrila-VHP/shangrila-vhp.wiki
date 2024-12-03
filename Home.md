@@ -12,7 +12,7 @@ Welcome to the shangrila-vhp wiki!
 * 12-01-2024
 * * Smartdraw's pricing model does not allow free use of the product/offering beyond the trial version. For now, I decided to install [Libre Draw](https://www.libreoffice.org/discover/draw/). Then leverage an online tutorial and get going. 
 * * The source file for Libre-Office Draw (not Libre Draw) can be located under the following location. Suffice to say, you will need Libre-Office Draw in order to open the source file. [link](https://github.com/Shangrila-VHP/shangrila-vhp/tree/main/design-and-scripting-public/libreoffice-draw)
-* * The exported image can also be located via [link](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/img/hacking-12-02-2024-and-onwards/12-01-2024%20-%20LibreOffice-Draw%20-jpg%20render-%20Conference%20Room%20-%20Practice%20session%2001.jpg) 
+* * The exported image can be located via this [link](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/img/hacking-12-02-2024-and-onwards/12-01-2024%20-%20LibreOffice-Draw%20-jpg%20render-%20Conference%20Room%20-%20Practice%20session%2001.jpg) 
 * * I did a screenshare recording, if anyone happens to be interested. Or if you'd like to join in the future and do some ethical hacking together. [Link to youtube video here](https://youtu.be/9CUg9Fc_SwA) 
 
 * 11-30-2024
