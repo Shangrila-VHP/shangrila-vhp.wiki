@@ -2,6 +2,11 @@ Welcome to the shangrila-vhp wiki!
 
 # Updates (Latest to earliest). 
 
+* 12-02-2024
+* * [Leveraging the basic modeling tutorial off of freecad's wiki](https://wiki.freecad.org/Basic_modeling_tutorial). 50% success rate. Method 02 didn't work for me upon first attempt. Also, it looks like if you have the entire object selected and generate a picture, then that is how the object is exported. In the greenish hue of the entire object being selected. 1 hour of effort tonight. 
+* * * So far, I have invested about 15.5 hours (15 and a half) towards beginning to learn Freecad, since the mid of last month (November). I am just starting to get comfortable with the UI. The learning curve is steep for me. 
+* * * Ledger for internal id: 860pdm29n Under Shangrila-VHP main container/bucket. (For internal purposes only)
+
 * 12-01-2024
 * * Smartdraw's pricing model does not allow free use of the product/offering beyond the trial version. For now, I decided to install [Libre Draw](https://www.libreoffice.org/discover/draw/). Then leverage an online tutorial and get going. 
 * * The source file for Libre-Office Draw (not Libre Draw) can be located under the following location. Suffice to say, you will need Libre-Office Draw in order to open the source file. [link](https://github.com/Shangrila-VHP/shangrila-vhp/tree/main/design-and-scripting-public/libreoffice-draw)
