@@ -2,6 +2,9 @@ Welcome to the shangrila-vhp wiki!
 
 # Updates (Latest to earliest). 
 
+
+* 12-03-2024
+* * 17:50 till 1957: Manually editing the main page! I guess I was in a trance or flow state.
 * 12-02-2024
 * * [Leveraging the basic modeling tutorial off of freecad's wiki](https://wiki.freecad.org/Basic_modeling_tutorial). 50% success rate. Method 02 didn't work for me upon first attempt. Also, it looks like if you have the entire object selected and generate a picture, then that is how the object is exported. In the greenish hue of the entire object being selected. 1.5 hour of effort tonight. 
 * * * Export of the renders. Rather simple exercise. But [here are the renders](https://github.com/Shangrila-VHP/shangrila-vhp/commit/0db94b4723a6c9345542733aa7e8dd3d28fc51a6).
