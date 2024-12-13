@@ -9,7 +9,7 @@ Welcome to the shangrila-vhp wiki!
 * * * Here is an actual aerial image of this property. Please note, that I do not own this image and it belongs to the property owner. 
 
 ![Amazing property](../img/property-12-11-2024.jpg)
-[property-12-11-2024.jpg](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/img/property-12-11-2024.jpg)
+
 
 * 12-03-2024
 * * 17:50 till 1957: Manually editing the main page! I guess I was in a trance or flow state.
