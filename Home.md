@@ -2,6 +2,10 @@ Welcome to the shangrila-vhp wiki!
 
 # Updates (Latest to earliest). 
 
+* 12-13-2024
+* * Watching Elkin diy is a form of therapy. For me, particularly in the sense that I now feel that I am too much into the research phase. [Video from Elkin's channel on Youtube](https://youtu.be/UPWpjnmL3B0?si=95EGb-bDTnrK1qIB). <- This shelter was put together by Elkin for < $900 US.  
+* * The research angle will help get to mass production. But I am not sure if Shangrila-VHP is anywhere near mass production. 
+ 
 * 12-12-2024
 * * A couple of days ago, I emailed a, whom I consider to be an extraordinarily gifted diy inventor. I didn't really know if I was going to get a response. And separately, I don't know how I have been feeling recently. Intuitively I feel that I need to make a shift from, 'doing to being.' '[via Zinn - no affiliation](Listen to Zinn's 'From Doing to Being' talk: https://www.youtube.com/watch?v=LXQqb0xFJ7g).' 
 * * * Today I was pleasantly surprised to have received a voicemail from not just a great inventor, but an absolutely wonderful human being. We had a great 2-hour discussion. And Paul was incredibly gracious, not only with their time. Like I said, an all around great individual. This has got to be one of the best meetings that I have had. In exchange, I have decided to help Paul re-design their website and see how we can ideate on helping enable newer streams of income. In addition to Paul's website and Paul's channel on YouTube. Entry for CRM: `86dve2r7h`
