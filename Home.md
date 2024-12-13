@@ -8,7 +8,7 @@ Welcome to the shangrila-vhp wiki!
 * * * The other issue is figuring out how to get a 20% downpayment for this property. As well, pay for the on-going mortgage. As the value of the property is 6-million-dollars Canadian. Originally I had anticipated that a property could be purchased for around [1.35 million dollars](https://docs.google.com/spreadsheets/d/1UCKKH7VVqoafzyE_3Dc9-L4a1Vtmi-4Hmhda887AsPc/edit?usp=sharing) and as been documented in the budget. However, this property comes with 100 + acres of land (more than 0.4 square kms). Also, in addition to the downpayment, there will be other expenses. However, upon first sight and I have yet to go and look at the property myself. But I love everything about this place. It's odd that the way the AI generated the house with red bricks and a longer chimney is what this house actually looks like. There were some other strange yet pleasant coincidences. 
 * * * Here is an actual aerial image of this property. Please note, that I do not own this image and it belongs to the property owner. 
 
-![Amazing property](../img/property-12-11-2024.jpg)
+![Amazing property]("../img/property-12-11-2024.jpg")
 
 
 * 12-03-2024
