@@ -2,6 +2,14 @@ Welcome to the shangrila-vhp wiki!
 
 # Updates (Latest to earliest). 
 
+* 12-14-2024
+* * I cold called a real-estate agent in the NM (New Mexico) region. I was hoping to get their voicemail on a Saturday. I was grateful to connect with an incredible husband and wife team. The person I spoke with is a wonderful person and I am very grateful for meeting with them. I have just reviewed a simple 'The utlimate guide to buying land - checklist' via their website. I have saved this checklist in my CRM. It's the little things that matter. Because I do not know how many real-estate agents take calls on a Saturday afternoon and also create simple checklists to help make their clients feel a bit more at ease. 
+* * I believe that if I continue doing the inner work, then the finances will take care of themselves. With Shangrila-VHP and sister initiatives evolving, hopefully into a Starfleet. My work in this reality would be done and I would have collected a lot of good karma. 
+* * Well, today, I am incredibly grateful to have met a great team. I am grateful to the Universe and to the incredible folks that I have met
+* * I guess at this point I will be over-sharing. But there is some charm to the desert life and living with complete self-reliance. 
+* * * I also stumbled across the following link and I have yet to speak to [Robert Mills from AZ](https://www.landflip.com/land-for-sale/10092-seller) But man, some of these images are breath-taking and the price point is just incredible. It makes me want to develop real-estate at these locations and just gift it to veterans and first responders. But, I also wish to create quality jobs. 
+* * * * Wow, 36 acres for about 50,000 US [link](https://www.landflip.com/land/290108) and [4 hours](https://www.google.com/maps/dir/Navajo+Nation,+New+Mexico,+USA/St+Johns,+Arizona+85936,+USA/) from the [Navajo Nation](https://en.wikipedia.org/wiki/Navajo_Nation). Very interesting co-incidences are happening!
+
 * 12-13-2024 (Second update in the evening)
 * * Well, the property that I stumbled across is on the Niagara Escarpment. So, basically the property is not open to development in the sense that the developer can do whatever they want. 
 * * My options include a. Creating a B&B (Bread and Breakfast) at this facility. b. Home Occupations. I am not sure if startups will fall under the category of a Home Occupation. But if all the stars align that I can request my investors to consider the price of the mortgage downpayment, mortgage payments and other expenses are part of the raise. 
