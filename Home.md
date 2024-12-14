@@ -2,6 +2,19 @@ Welcome to the shangrila-vhp wiki!
 
 # Updates (Latest to earliest). 
 
+* 12-13-2024 (Second update in the evening)
+* * Well, the property that I stumbled across is on the Niagara Escarpment. So, basically the property is not open to development in the sense that the developer can do whatever they want. 
+* * My options include a. Creating a B&B (Bread and Breakfast) at this facility. b. Home Occupations. I am not sure if startups will fall under the category of a Home Occupation. But if all the stars align that I can request my investors to consider the price of the mortgage downpayment, mortgage payments and other expenses are part of the raise. 
+* * * Considering that Shangrila-VHP has been envisioned to be a health-care facility. I wonder if the status of the facility being a healthcare facility would stay under the 'home occupation' category.
+* * * Operating Shangrila-VHP as a B&B is tricky. But, **if** that was going to happen, then Chatgpt is telling me that there will be the need to construct more than 11 (so 12) rooms/units on site. I haven't verified the math as of yet, but taking a glance at it past 21:40 ish, it looks to be about right. Source: [https://chatgpt.com/share/675cee86-d6f8-8013-92a3-9898366b7dea](https://chatgpt.com/share/675cee86-d6f8-8013-92a3-9898366b7dea). 
+* * * * I thought $150 CAD per night would be very costly. But then I did a preliminary search and noticed that it is not uncommon to have B&B inns go at this price range. [Sample via expedia](https://www.expedia.ca/Canada-Bed-And-Breakfast.d31-aaBedAndBreakfast.Travel-Guide-Accommodation)
+* * * Next and I emailed the realtor (real estate agent) about this. I wonder if a 'healthcare' facility would qualify as a 'home occupation' for this property. That would, in theory, help a lot. Because running a healthcare facility as a B&B doesn't seem like a smart/wise thing to do. 
+* * * The following (below), are excerpts from the email I just queued as an email to the realtor. Where I was thinking out loud. 
+* * * * **Mortgage:** The 'accelerated weekly' mortgage payments with 20% down will amount to: 6674 each week. (21.5 year ammortization). Source: [CIBC mortgage calculator - I tried others also. This one works](https://www.cibc.com/en/personal-banking/mortgages/calculators/payment-calculator.html)
+* * * *  **Note to self:** I'd have to go back and re-do my budget. As a mortgage is one of the bigger expenses. But not the only one: [https://docs.google.com/spreadsheets/d/1UCKKH7VVqoafzyE_3Dc9-L4a1Vtmi-4Hmhda887AsPc/edit?gid=1086720522#gid=1086720522](https://docs.google.com/spreadsheets/d/1UCKKH7VVqoafzyE_3Dc9-L4a1Vtmi-4Hmhda887AsPc/edit?gid=1086720522#gid=1086720522)
+* * * * * Also, I am not sure if mortgage payments should go under opex or capex. Anyhow, I put it under opex for now. But what abou the downpayment.
+* * * * *  **Zoning:** I wonder if I made a couple of phone calls. If the town will be willing to make a concession. As the facility is envisioned to be a center equipping hope and healing. 
+
 * 12-13-2024
 * * Watching Elkin diy is a form of therapy. For me, particularly in the sense that I now feel that I am too much into the research phase. [Video from Elkin's channel on Youtube](https://youtu.be/UPWpjnmL3B0?si=95EGb-bDTnrK1qIB). <- This shelter was put together by Elkin for < $900 US.  
 * * The research angle will help get to mass production. But I am not sure if Shangrila-VHP is anywhere near mass production. 
