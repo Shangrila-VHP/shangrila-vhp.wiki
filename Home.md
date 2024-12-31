@@ -9,7 +9,7 @@ Welcome to the shangrila-vhp wiki!
 * 12-27-2024 to 12-30-2024
 * * Days of Devops heavy mode comes to a conclusion.
 * * Updates have gone directly at the following location. [Link](https://github.com/Shangrila-VHP/shangrila-vhp/tree/main/days-of-devops-86dvhrjzj)
-* * Learning to build the infrastructure that to support the operations. 
+* * Learning to build the infrastructure that will support the operations. 
 * * Wins and lessons learned documented into relevant containers and files on github and internal document management system and project management systems.
 
 * 12-27-2024
