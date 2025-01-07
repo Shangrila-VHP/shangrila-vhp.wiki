@@ -2,6 +2,13 @@ Welcome to the shangrila-vhp wiki!
 
 # Updates (Latest to earliest). 
 
+* 01-07-2025
+* * Days_of_Devops continued past the previous entry. I managed to repurpose older machines and devices. It looks like I want to run Kubernetes on these machines. But for now, I think the heavy lifting can be had by one or two units. 
+* * I then spent time with my child and watched movies to relax. 
+* * Since my sleeping schedule was all over the place, I made sure to prioritize my well-being. This entry is being made on the day of (January the 7th). I am thinking about my mental health and the overall well-being of our leaders. But right now, I need to focus on myself. So I've been taking action and budgeting for that purpose. 
+* * It's 04:40 AM local time at the moment. I am creating the structure for the entire year. Basically, I have my items go into a singular document. I call it '3 things'. I now have a snapshot of what I've been working on almost everyday for the past 4 years. The updates in this wiki only capture Shangrila-VHP specific updates. Since it is a dynamic document, meaning the URL pulls the item from the database in the project management system of my choice (for now). The document has been ballooning up, as it's got too many entries for 6 months. So I have now decided to split the document into chunks of 4 months. That's what I was doing for the past 30 or 40 minutes or so. 
+* * I also have my vision board open in front of me. A tea that I made myself, meditative music playing and my lipstick. As I ran out of lip-balm. I am going to do some pushups and then then it's back to work. 
+
 * 12-31-2024
 * * Cleaning up Days_of_Devops notes
 * * Generated a new render and updating the Readme.me file a little bit [link to home page](https://github.com/Shangrila-VHP/shangrila-vhp)
