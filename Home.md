@@ -2,6 +2,10 @@ Welcome to the shangrila-vhp wiki!
 
 # Updates (Latest to earliest). 
 
+* 01-14-2025 (Second update for the day)
+* * I have decided to write a picture-book for adults experiencing anxiety. And after that, write a book. I will complete the Project Management course that I am taking. And balancing self-care and priorities, I will keep chipping away at Shangrila-VHP. Because I really want to make a dent in this area. In a way that is meaningful. But I also feel that the book that I write could help improve or maybe even save someone's life. For now, the frequency of updates for Shangrila-VHP may not be as much as the past 6 to 8 months. 
+* * I am also becoming a parent who is more conscious and aware each day. So just priorities. Specific to the impact pledges and projects, I will continue developing the human and AI structure to get meaningful work done in the different realms. Feedback is always welcome!
+
 * 01-14-2025
 * * During the past week or so. I've taken self-care to the next level. I've sought to put self-care first and this means everything comes later. It is true that you cannot pour from an empty cup. When someone said this to me back in the year 2019, I took it personally. I should not have. However, I also realize that if an individual is not willing to make the change towards self-care (grounded in self-love and compassion for oneself), then no force on the planet can force them to do so. So, 
 * * * I seek to marry self-care with consistency. Primarily I have been focusing on the core pillars. Namely: Exercise, regular sleep and sleeping and waking up at a consistent time, nutrition (extremely lean budget atm. But I am sure that if I do meal-prep, that I can eat healthy-ish in my budget). I've also budgeted out for the next 4 months and prioritized my mental-well-being. 
