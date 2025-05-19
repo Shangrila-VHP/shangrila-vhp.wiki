@@ -8,7 +8,7 @@ Welcome to the shangrila-vhp wiki!
 
 * 05-18-2025:
 * * I did some initial meditations with Chatgpt on how to start creating one's own 3d-printer for mud/dirt and/or concrete. [Link](https://github.com/Shangrila-VHP/shangrila-vhp/issues/36)
-* * I spent a fair bit of time here. [Tinkering with TinkerCAD](https://github.com/Shangrila-VHP/shangrila-vhp/issues/38) Note to self: **It really pays to invest in the basics/foundations!** Otherwise, time and energy is spent going back and forth and forgetting and re-learning.
+* * I spent 2 to 2.5 hours here ⏳ : [Tinkering with TinkerCAD](https://github.com/Shangrila-VHP/shangrila-vhp/issues/38) Note to self: **It really pays to invest in the basics/foundations!** Otherwise, time and energy is spent going back and forth and forgetting and re-learning.
 * * I closed a couple of stale/unrelated issues
 * * I opened a new issue. As the numbers have to be updated. [Link](https://github.com/Shangrila-VHP/shangrila-vhp/issues/39)
 * * Also, a couple of weeks back I found a pallet in the trash behind the grocery store. It would be cool to make a foldable workbench for the 3d-printer. In hindsight, even though the pallet was in the trash (next to the large trash bin, behind the store). Still, I should have asked the management of the grocery store. 
