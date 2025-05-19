@@ -5,6 +5,8 @@ Welcome to the shangrila-vhp wiki!
 * 05-19-2025:
 * * Come back and [Tinker with TinkerCAD](https://github.com/Shangrila-VHP/shangrila-vhp/issues/38).
 * * 🎯 Target is to complete three chapters from the book each day. Which is 6 hours of [Deep work](https://www.amazon.com/Deep-Work-Focused-Success-Distracted/dp/1455586692)
+* * https://github.com/Shangrila-VHP/shangrila-vhp/issues/42
+- [x] test
 
 * 05-18-2025:
 * * I did some initial meditations with Chatgpt on how to start creating one's own 3d-printer for mud/dirt and/or concrete. [Link](https://github.com/Shangrila-VHP/shangrila-vhp/issues/36)
