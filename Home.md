@@ -4,6 +4,8 @@ Welcome to the shangrila-vhp wiki!
 
 Updates from today will go here. Will attach file directly. 
 
+* 05-19-2025: 
+* * Updates from the day will go directly on here. [link](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/3dprinting/TinkerCAD/05-19-2025%20-%20Updates.md)
 
 * 05-18-2025:
 * * I did some initial meditations with Chatgpt on how to start creating one's own 3d-printer for mud/dirt and/or concrete. [Link](https://github.com/Shangrila-VHP/shangrila-vhp/issues/36)
