@@ -3,7 +3,7 @@ Welcome to the shangrila-vhp wiki!
 # Updates (Latest to earliest) 
 
 * 05-19-2025:
-* * Come back and [Tinker with TinkerCAD](https://github.com/Shangrila-VHP/shangrila-vhp/issues/38). 🎯 Target is to complete two chapters from the book.
+* * Come back and [Tinker with TinkerCAD](https://github.com/Shangrila-VHP/shangrila-vhp/issues/38). 🎯 Target is to complete three chapters from the book each day.
 
 * 05-18-2025:
 * * I did some initial meditations with Chatgpt on how to start creating one's own 3d-printer for mud/dirt and/or concrete. [Link](https://github.com/Shangrila-VHP/shangrila-vhp/issues/36)
