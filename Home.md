@@ -2,12 +2,7 @@ Welcome to the shangrila-vhp wiki!
 
 # Updates (Latest to earliest) 
 
-* 05-19-2025:
-* * Come back and [Tinker with TinkerCAD](https://github.com/Shangrila-VHP/shangrila-vhp/issues/38).
-* * 🎯 Target is to complete three chapters from the book each day. Which is 6 hours of [Deep work](https://www.amazon.com/Deep-Work-Focused-Success-Distracted/dp/1455586692)
-* * https://github.com/Shangrila-VHP/shangrila-vhp/issues/42
-- [] test 
-![Training_ A lidded box - Started 05-18-2025_ Make_ The Complete Guide to TinkerCAD by Lydia Sloan Cline #38 on Github (1)](https://github.com/user-attachments/assets/da4047ff-3690-4bcd-a151-e7c293847c59)
+Updates from today will go here. Will attach file directly. 
 
 
 * 05-18-2025:
