@@ -8,6 +8,7 @@ Welcome to the shangrila-vhp wiki!
 * 05-19-2025: 
 * * Updates from the day directly in here ▶️ [link](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/3dprinting/TinkerCAD/05-19-2025/Training%2005-19-2025.md)
 * * Good day today. Good accomplishments. I am grateful!
+* * This is off-topic. I don't really understand how civilizations that are long gone were able to make such precise cuts in stone! Here is a sample from [South America](https://www.dropbox.com/scl/fi/p6tzf8agbqlnkdmmsx307/2025-05-17-01.25.57.png?rlkey=sdpuqbc7j42bwhl3kq5zib753&st=kmf82tj0&dl=0) I don't own this image. Also, I think that some of the South American civilizations  existed way before 2000 years ago. This is my guess, I don't know for sure. Still, it's remarkable, the level of precision involving structures of this size.
 
 * 05-18-2025:
 * * I did some initial meditations with Chatgpt on how to start creating one's own 3d-printer for mud/dirt and/or concrete. [Link](https://github.com/Shangrila-VHP/shangrila-vhp/issues/36)
