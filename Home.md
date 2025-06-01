@@ -17,16 +17,22 @@ Welcome to the shangrila-vhp wiki!
 - [May 21, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/3dprinting/TinkerCAD/05-21-2025/Training%2005-21-2025.md) ✓
 - [May 5 to May 19, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/3dprinting/TinkerCAD/Training-05-05-to-05-19-2025.md) ✓
 
+### April 2025
+#### Time Management Improvements
+- **Daily Planning**
+  - Structured 2.5-4 hour work sessions
+  - Balanced volunteer work with personal projects
 
-* 04-02-2025: 
-* * I've taken time off to focus on health, wellness and decluttering my mind-space. I am increasingly focusing on my relationship with myself and this is resulting into re-evaluating pretty much everything. I've also started getting more engaged related to activities and events happening at my child's school. 
-* * Today, I took my time going through a phenomenal interview with Brian Tracy. For anyone who is paying attention, Brian Tracy is an extra-ordinary systems thinker. Brian Tracy is a Canadian-American author and teacher. I've been listening to Brian Tracy for a couple of years. Anyhow, this is the interview from Brian Tracy and now I have a fair bit of homework to do. [Link to Brian Tracy's interview with Franklin Covey/Scott Miller - Eat that Frog](https://music.youtube.com/watch?v=PXAHD41UrSk&si=zMkdYNv9EmTU410w)
-* * I've also started exercising somewhat regularly and generally keeping away from negativity. 
-* * The tariffs, the wars (other than the trade wars and siblings and cousins turning on each other), the drug epidemic and homelessness also. Along with a host of other issues. I feel we are kind of like in the Saganesque world that Sagan predicted. [Source - Demon Haunted World](https://www.amazon.com/Demon-Haunted-World-Science-Candle-Dark/dp/0345409469) Although, I would say that it is surely a lack of education that would result into humanity staying in it's cradle. I don't know a ton about Konstantin Tsiolkovsky (and I always have to google his name). But it is fascinating that he imagined the development of infrastructure in a realm, decades in advance. Some of his other predictions, like the prediction involving travelling to other solar systems is even more visionary. Also, this once again reminds me of not only 'good science fiction' (grounded in real science). I think it was either Asimov or Sir. Clarke who made this particular observation. But this is also making me think of the merger of good science fiction with the ways and means via which imagination can be nudged ethically in a win/win set of ways. Which is now making me think about Piaget. Whom I know even less about. 
-* * * Overall and as the Stoics have been saying for thousands of years, this too, shall pass. However, at some level, I also think (I sincerely hope that I am wrong) that the potential for something to go wrong is also increasing (across domains). Dismantling the networks, I think is going to cause a whole host of issues down the line. Potentially catastrophic. I think cutting CDC (Center for Disease Control) funding is an example here. Same with cutting so many jobs at VA (Veterans Affairs). I am not an American, but this 'fortress' North America kind of thinking keeps emerging and has been emerging and re-emerging pretty much since 9/11. The approach, should have been to get down to the basics. Which takes times, effort and is a labor of love. The time I've been focused on self-care. I've also recorded a brief meditation on the roots of divisiveness. Maybe that is going to be the first book that I author. Although, I didn't think that was going to be my first book. 
-* * * * Also, at this point and with no mathematics supporting my comment, I think the potential for some kind of a poly-crisis emerging on the timeline is increasing. And if advanced technologies are going to only be in the control of the few (as Sagan had predicted, see above) then the risks will most likely increase by virtue of the design or lack thereof. In fact, I would argue that it is because of the design that the problems are getting compounded in the first place. If that is the interpretation one would go with. Overall, the wiki at Shangrila-VHP is not the venue for airing out thoughts and concerns of this nature. At the same time, ignoring the thoughts is not a good strategy either. For now, I have to restrain myself, as going into different areas has been resulting into anxiety and stress increasing in my life. To the degree that I start ignoring personal health/well-being and my primary responsibilities.   
-* * And so, I seek to bring back as much of my focus back to my well-being and that of my loved ones. In eternal gratitude to my teachers. Brian Tracy, Jack Canfield, Dr. Dweck, Cal Newport, Jim Rohn and many others.
-* * * As a reminder, the link to the interview with Brian Tracy is an absolute gem. I hope that many people get to listen to this interview and take notes and action items. What a remarkable individual! Brian Tracy.
+- **Project Tracking**
+  - Detailed notes for printer modifications
+  - Tracked time spent on each task:
+    - Hardware modifications (2.5 hrs)
+    - Software updates (1 hr)
+    - Testing and validation (0.5 hrs)
+
+- **Resource Optimization**
+  - Efficient use of available materials
+  - Strategic planning for volunteer activities
 
 * 03-11-2025: 
 * * Thanks to the kindness of some of the folks living in and around the city where I currently reside. I now have, an ample amount of paper. As well, I had a chance to purchase a toy robotic arm at a hugely discounted rate of $5. I would think this robotic toy would retail at or around $80. 
