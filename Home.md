@@ -14,9 +14,7 @@ Welcome to the shangrila-vhp wiki!
 - [May 27, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/3dprinting/TinkerCAD/Training-05-27-2025.md) ✓
 - [May 25, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/3dprinting/TinkerCAD/Training-05-25-2025.md) ✓
 - [May 23, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/3dprinting/TinkerCAD/Training-05-23-2025.md) ✓
-
-* 05-21-2025: 
-* * [x] Updates from the day directly in here ▶️ [link](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/3dprinting/TinkerCAD/05-21-2025/Training%2005-21-2025.md)
+- [May 21, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/3dprinting/TinkerCAD/05-21-2025/Training%2005-21-2025.md) ✓
 
 * 05-19-2025: 
 * * [x] Updates from the day directly in here ▶️ [link](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/3dprinting/TinkerCAD/05-19-2025/Training%2005-19-2025.md)
