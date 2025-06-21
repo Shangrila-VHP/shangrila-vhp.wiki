@@ -6,18 +6,18 @@ Welcome to the shangrila-vhp wiki!
 ### June 2025
 - June 21, 2025: Simple edits to the main ReadMe. Adding image from some of the designs prototyped so far. 10 minutes.
 - June 12, 2025: On a break from project. Focusing on personal health, personal development and priorities. Will reinstitute weekly and monthly planning and keep chipping away at the designs. If you are reading this and have kept up with the updates, please feel free to reach out to discuss further development! Thank you!
-- [June 01, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/3dprinting/TinkerCAD/Training-06-01-2025.md) ✓
+- [June 01, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design--scripting-ML-public/3dprinting/TinkerCAD/Training-06-01-2025.md) ✓
 
 ### May 2025
-- [May 31, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/3dprinting/TinkerCAD/Training-05-31-2025.md) ✓
-- [May 30, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/3dprinting/TinkerCAD/Training-05-30-2025.md) ✓
-- [May 29, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/3dprinting/TinkerCAD/Training-05-29-2025.md) ✓
-- [May 28, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/3dprinting/TinkerCAD/Training-05-28-2025.md) ✓
-- [May 27, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/3dprinting/TinkerCAD/Training-05-27-2025.md) ✓
-- [May 25, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/3dprinting/TinkerCAD/Training-05-25-2025.md) ✓
-- [May 23, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/3dprinting/TinkerCAD/Training-05-23-2025.md) ✓
-- [May 21, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/3dprinting/TinkerCAD/05-21-2025/Training%2005-21-2025.md) ✓
-- [May 5 to May 19, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/3dprinting/TinkerCAD/Training-05-05-to-05-19-2025.md) ✓
+- [May 31, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design--scripting-ML-public/3dprinting/TinkerCAD/Training-05-31-2025.md) ✓
+- [May 30, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design--scripting-ML-public/3dprinting/TinkerCAD/Training-05-30-2025.md) ✓
+- [May 29, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design--scripting-ML-public/3dprinting/TinkerCAD/Training-05-29-2025.md) ✓
+- [May 28, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design--scripting-ML-public/3dprinting/TinkerCAD/Training-05-28-2025.md) ✓
+- [May 27, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design--scripting-ML-public/3dprinting/TinkerCAD/Training-05-27-2025.md) ✓
+- [May 25, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design--scripting-ML-public/3dprinting/TinkerCAD/Training-05-25-2025.md) ✓
+- [May 23, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design--scripting-ML-public/3dprinting/TinkerCAD/Training-05-23-2025.md) ✓
+- [May 21, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design--scripting-ML-public/3dprinting/TinkerCAD/05-21-2025/Training%2005-21-2025.md) ✓
+- [May 5 to May 19, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design--scripting-ML-public/3dprinting/TinkerCAD/Training-05-05-to-05-19-2025.md) ✓
 
 ### April 2025
 #### Time Management Improvements
@@ -56,7 +56,7 @@ Welcome to the shangrila-vhp wiki!
 * * Earlier during the afternoon, I thought of tinkering inside of this container [link](https://github.com/Shangrila-VHP/shangrila-vhp/issues/30) and just beginning to put Nvidia gen-ai capabilities in order to start defining problems are opportunities and local t the region. Once I was in the container, my mind started making connections. So between tinkering with Nvidia's online portal and gathering and sharing my thoughts, I think I spent 85 minutes there
 * * Since then, I've been trying to get the Linux cluster up and running. _7 hours later_, I've made some progress. But the cluster is not up as of yet. 
 * * * Also, one of the AIs recommended Proxmox. Seems interesting upon first glance, [Source via Youtube](https://www.youtube.com/watch?v=GMAvmHEWAMU) Maybe something that can be explored later on.
-* * * Also, the machines wrote the scripts (mostly in February and some today). I just provided the continuous prompts. I think I did a decent job preventing the private details from ending up on a public repository on Github (here). While at the same time, being able to share most (almost all) of the code. In the hopes that it can help someone else. Here's the link to the sub-folder here on Github [link to shell scripts](https://github.com/Shangrila-VHP/shangrila-vhp/tree/main/design-and-scripting-public/shell_scripts) The scripts have helped me gather data. This data is then used for auditing. Which helps me make informed (well, that is the intention at least) decisions on how the cluster should be setup. The hardware is older and I am trying to squeeze every bit of resourcefulness out of it. 
+* * * Also, the machines wrote the scripts (mostly in February and some today). I just provided the continuous prompts. I think I did a decent job preventing the private details from ending up on a public repository on Github (here). While at the same time, being able to share most (almost all) of the code. In the hopes that it can help someone else. Here's the link to the sub-folder here on Github [link to shell scripts](https://github.com/Shangrila-VHP/shangrila-vhp/tree/main/design--scripting-ML-public/shell_scripts) The scripts have helped me gather data. This data is then used for auditing. Which helps me make informed (well, that is the intention at least) decisions on how the cluster should be setup. The hardware is older and I am trying to squeeze every bit of resourcefulness out of it. 
 * 03-06-2025 (Past midnight)
 * * Quick update for reference. Unity's documentation looks pretty good and upon first glance. I think, this is one area, where I think OpenSource software typically could be better. I have some ideas there. But here is a link to the documentation by Unity and if anyone else happens to be interested. [Link to documentation by Unity](https://docs.unity3d.com/560/Documentation/Manual/UnityManual.html)
 * 03-05-2025
@@ -211,7 +211,7 @@ Welcome to the shangrila-vhp wiki!
 
 * 12-01-2024
 * * Smartdraw's pricing model does not allow free use of the product/offering beyond the trial version. For now, I decided to install [Libre Draw](https://www.libreoffice.org/discover/draw/). Then leverage an online tutorial and get going. 
-* * The source file for Libre-Office Draw (not Libre Draw) can be located under the following location. Suffice to say, you will need Libre-Office Draw in order to open the source file. [link](https://github.com/Shangrila-VHP/shangrila-vhp/tree/main/design-and-scripting-public/libreoffice-draw)
+* * The source file for Libre-Office Draw (not Libre Draw) can be located under the following location. Suffice to say, you will need Libre-Office Draw in order to open the source file. [link](https://github.com/Shangrila-VHP/shangrila-vhp/tree/main/design--scripting-ML-public/libreoffice-draw)
 * * The exported image can be located via this [link](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/img/hacking-12-02-2024-and-onwards/12-01-2024%20-%20LibreOffice-Draw%20-jpg%20render-%20Conference%20Room%20-%20Practice%20session%2001.jpg) 
 * * I did a screenshare recording, if anyone happens to be interested. Or if you'd like to join in the future and do some ethical hacking together. [Link to youtube video here](https://youtu.be/9CUg9Fc_SwA) 
 
