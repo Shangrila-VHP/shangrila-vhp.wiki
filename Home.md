@@ -5,6 +5,10 @@ Welcome to the shangrila-vhp wiki!
 
 ### June 2025
 - June 21, 2025: Simple edits to the main ReadMe. Adding image from some of the designs prototyped so far. 10 minutes. Also, I am back to school [link](https://github.com/genidma/back2school) (But this repository is private). I will continue to create the structure and continue enabling supports for Shangrila. Thank you.
+- June 20, 2025: Yesterday, I was tired. But I managed to get Jupyter Notebooks [link](https://jupyter.org/about) working for the first time. I've tinkered with Jupyter notebooks in the past (must have been a decade or so), but never had success. Hence, it was fun and exciting to be able to begin to look into the capabilities that Jupyter can power. I can see how this technology could be useful in order to drive data driven decisions grounded in reason and empathy. I have yet to actually try an offering via Google, which I have heard is better than Jupyter. Anyhow, according to Google AI powered search results. 
+
+> Jupyter Notebooks are primarily used as an interactive computational environment for data analysis, data visualization, and code documentation. They allow users to combine code, text, and visualizations into a single document, making them useful for exploration, experimentation, and communication of results
+
 - June 12, 2025: On a break from project. Focusing on personal health, personal development and priorities. Will reinstitute weekly and monthly planning and keep chipping away at the designs. If you are reading this and have kept up with the updates, please feel free to reach out to discuss further development! Thank you!
 - [June 01, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design--scripting-ML-public/3dprinting/TinkerCAD/Training-06-01-2025.md) ✓
 
