@@ -4,7 +4,8 @@ Welcome to the shangrila-vhp wiki!
 # Training Logs
 
 ### June 2025
-- June 12, 2025: On a break from project. Focusing on personal health, personal development, priorities and work in another realm. Will reinstitute weekly and monthly planning and keep chipping away at the designs. If you are reading this and have kept up with the updates, please feel free to reach out to discuss further development! Thank you!
+- June 21, 2025: Simple edits to the main ReadMe. Adding image from some of the designs prototyped so far. 10 minutes.
+- June 12, 2025: On a break from project. Focusing on personal health, personal development and priorities. Will reinstitute weekly and monthly planning and keep chipping away at the designs. If you are reading this and have kept up with the updates, please feel free to reach out to discuss further development! Thank you!
 - [June 01, 2025](https://github.com/Shangrila-VHP/shangrila-vhp/blob/main/design-and-scripting-public/3dprinting/TinkerCAD/Training-06-01-2025.md) ✓
 
 ### May 2025
