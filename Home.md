@@ -6,6 +6,7 @@ Welcome to the shangrila-vhp wiki!
 ### Jan, 2026
 - January 28/29, 2026: 
 - - updates via [#58](https://github.com/Shangrila-VHP/shangrila-vhp/issues/58)
+- - [#59](https://github.com/Shangrila-VHP/shangrila-vhp/issues/59) deployment to surge mostly and troubleshooting
 - - [#63](https://github.com/Shangrila-VHP/shangrila-vhp/issues/63) was a leftover item. closed
 
 
