@@ -5,7 +5,7 @@ Welcome to the shangrila-vhp wiki!
 
 ### Jan, 2026
 - January 28/29, 2026: 
-- - updates via [#58](https://github.com/Shangrila-VHP/shangrila-vhp/issues/58)
+- - updates via [#58](https://github.com/Shangrila-VHP/shangrila-vhp/issues/58). [site](https://svhp.surge.sh/)
 - - - fyi: there was a duplicate item [53](https://github.com/Shangrila-VHP/shangrila-vhp/issues/53)
 - - [#59](https://github.com/Shangrila-VHP/shangrila-vhp/issues/59) deployment to surge mostly and troubleshooting
 - - [#63](https://github.com/Shangrila-VHP/shangrila-vhp/issues/63) was a leftover item. closed
@@ -15,6 +15,7 @@ Welcome to the shangrila-vhp wiki!
 - - oneshot (AI prompt): generated a plan for [issue 11](https://github.com/Shangrila-VHP/shangrila-vhp/issues/11)
 - - [updated to 18](https://github.com/Shangrila-VHP/shangrila-vhp/issues/18) created v1.1 of the plan
 - - image gen for [19](https://github.com/Shangrila-VHP/shangrila-vhp/issues/19) by Copilot 
+- - " " for [22](https://github.com/Shangrila-VHP/shangrila-vhp/issues/22) by Copilot. placing directly on main page of newly created website. link via 58 above. 
 
 
 ### June 2025
