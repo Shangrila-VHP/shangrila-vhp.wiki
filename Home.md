@@ -12,6 +12,7 @@ Welcome to the shangrila-vhp wiki!
 - - **added** but not tackled this day:
 - - - [plans](https://github.com/Shangrila-VHP/shangrila-vhp/issues/64)
 - - - [ms clarity](https://github.com/Shangrila-VHP/shangrila-vhp/issues/62) well semi tackled
+- - oneshot (AI prompt): generated a plan for [issue 11](https://github.com/Shangrila-VHP/shangrila-vhp/issues/11)
 
 
 ### June 2025
