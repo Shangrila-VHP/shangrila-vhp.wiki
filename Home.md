@@ -14,6 +14,7 @@ Welcome to the shangrila-vhp wiki!
 - - - [ms clarity](https://github.com/Shangrila-VHP/shangrila-vhp/issues/62) well semi tackled
 - - oneshot (AI prompt): generated a plan for [issue 11](https://github.com/Shangrila-VHP/shangrila-vhp/issues/11)
 - - [updated to 18](https://github.com/Shangrila-VHP/shangrila-vhp/issues/18) created v1.1 of the plan
+- - image gen for [19](https://github.com/Shangrila-VHP/shangrila-vhp/issues/19) by Copilot 
 
 
 ### June 2025
