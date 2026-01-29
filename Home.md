@@ -3,6 +3,12 @@ Welcome to the shangrila-vhp wiki!
 # Updates (Latest to earliest) 
 # Training Logs
 
+### Jan, 2026
+- January 28/29, 2026: 
+- - updates via #58
+- - #63 was a leftover item. closed
+
+
 ### June 2025
 - June 21, 2025: Simple edits to the main ReadMe. Adding image from some of the designs prototyped so far. 10 minutes. Also, I am back to school [link](https://github.com/genidma/back2school) (But this repository is private). I will continue to create the structure and continue enabling supports for Shangrila. Thank you.
 - June 20, 2025: Yesterday, I was tired. But I managed to get Jupyter Notebooks [link](https://jupyter.org/about) working for the first time. I've tinkered with Jupyter notebooks in the past (must have been a decade or so), but never had success. Hence, it was fun and exciting to be able to begin to look into the capabilities that Jupyter can power. I can see how this technology could be useful in order to drive data driven decisions grounded in reason and empathy. I have yet to actually try an offering via Google, which I have heard is better than Jupyter. Anyhow, according to Google AI powered search results. 
