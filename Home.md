@@ -17,6 +17,7 @@ Welcome to the shangrila-vhp wiki!
 - - image gen for [19](https://github.com/Shangrila-VHP/shangrila-vhp/issues/19) by Copilot 
 - - " " for [22](https://github.com/Shangrila-VHP/shangrila-vhp/issues/22) by Copilot. placing directly on main page of newly created website. link via 58 above. 
 - - [#24](https://github.com/Shangrila-VHP/shangrila-vhp/issues/24) created v1.1 of the plan
+- - [#67](https://github.com/Shangrila-VHP/shangrila-vhp/issues/67) creation only. this will probably take 1 minute to implement or less.
 
 
 ### June 2025
