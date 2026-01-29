@@ -13,6 +13,7 @@ Welcome to the shangrila-vhp wiki!
 - - - [plans](https://github.com/Shangrila-VHP/shangrila-vhp/issues/64)
 - - - [ms clarity](https://github.com/Shangrila-VHP/shangrila-vhp/issues/62) well semi tackled
 - - oneshot (AI prompt): generated a plan for [issue 11](https://github.com/Shangrila-VHP/shangrila-vhp/issues/11)
+- - [updated to 18](https://github.com/Shangrila-VHP/shangrila-vhp/issues/18) created v1.1 of the plan
 
 
 ### June 2025
