@@ -9,7 +9,9 @@ Welcome to the shangrila-vhp wiki!
 - - - fyi: there was a duplicate item [53](https://github.com/Shangrila-VHP/shangrila-vhp/issues/53)
 - - [#59](https://github.com/Shangrila-VHP/shangrila-vhp/issues/59) deployment to surge mostly and troubleshooting
 - - [#63](https://github.com/Shangrila-VHP/shangrila-vhp/issues/63) was a leftover item. closed
-- - **added** but not tackled this day: [plans](https://github.com/Shangrila-VHP/shangrila-vhp/issues/64)
+- - **added** but not tackled this day:
+- - - [plans](https://github.com/Shangrila-VHP/shangrila-vhp/issues/64)
+- - - [ms clarity](https://github.com/Shangrila-VHP/shangrila-vhp/issues/62) well semi tackled
 
 
 ### June 2025
