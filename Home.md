@@ -11,7 +11,7 @@ Welcome to the shangrila-vhp wiki!
 - - - note: wing person today. kilo (kilo-auto/free model)
 
 ### Feb - Mar, 2026
-- please see the project tracker directly for updates via [link](url)](https://github.com/orgs/Shangrila-VHP/projects/3/views/3)
+- please see the project tracker directly for updates via [link](https://github.com/orgs/Shangrila-VHP/projects/3/views/3)
 
 ### Jan, 2026
 - January 28/29, 2026: 
