@@ -1,7 +1,17 @@
 Welcome to the shangrila-vhp wiki!
 
 # Updates (Latest to earliest) 
-# Training Logs
+
+### April, 2026
+- April 8th, 2026: 
+- - #72 - esbuild vulnerability: Resolved: esbuild 0.25.12 now includes the fix for CORS vulnerability. All dependabot security alerts are fixed
+- - #78 - Security: GitHub CLI Token Exposure. Resolved: Replaced broad repo scope token with fine-grained PAT. New token only has access to shangrila-vhp repo. Verified with API tests
+- - #68 - Low priority: leftover text in readme. Cleaned up: consolidated rammed earth options, removed empty placeholders'
+- - #79 - Port google drive based budget into readme (WIP). Added budget overview section to README.md. Linked to Google Sheets for updates. Added totals: With land and without. 
+- - - note: wing person today. kilo (kilo-auto/free model)
+
+### Feb - Mar, 2026
+- please see the project tracker directly for updates via [link](url)](https://github.com/orgs/Shangrila-VHP/projects/3/views/3)
 
 ### Jan, 2026
 - January 28/29, 2026: 
